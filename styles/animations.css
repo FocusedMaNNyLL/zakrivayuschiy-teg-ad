@@ -1,1 +1,36 @@
-.sparks{opacity:0}.core,.main-body,.contour{transition:fill .3s}.like-icon:hover .core,.like-icon:hover .main-body{fill:black}.like-icon:active .core,.like-icon:active .main-body,.like-icon.is-liked .core,.like-icon.is-liked .main-body,.like-icon.is-liked .contour{fill:red}.like-icon.is-liked .heart{transform-origin:center;animation:heart .3s .1s ease-in alternate 2}.like-icon.is-liked .sparks{animation:sparks .3s .3s ease-in alternate 2}@keyframes heart{to{transform:scale(1.25)}}@keyframes sparks{to{opacity:1}}
+.sparks {
+  opacity: 0;
+}
+
+.core, .main-body, .contour {
+  transition: fill .3s;
+}
+
+.like-icon:hover .core, .like-icon:hover .main-body {
+  fill: black;
+}
+
+.like-icon:active .core, .like-icon:active .main-body, .like-icon.is-liked .core, .like-icon.is-liked .main-body, .like-icon.is-liked .contour {
+  fill: red;
+}
+
+.like-icon.is-liked .heart {
+  transform-origin: center;
+  animation: heart .3s .1s ease-in alternate 2;
+}
+
+.like-icon.is-liked .sparks {
+  animation: sparks .3s .3s ease-in alternate 2;
+}
+
+@keyframes heart {
+  to {
+    transform: scale(1.25);
+  }
+}
+
+@keyframes sparks {
+  to {
+    opacity: 1;
+  }
+}
