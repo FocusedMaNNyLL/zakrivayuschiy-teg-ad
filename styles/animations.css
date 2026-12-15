@@ -1,11 +1,1 @@
-/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
+.sparks{opacity:0}.core,.main-body,.contour{transition:fill .3s}.like-icon:hover .core,.like-icon:hover .main-body{fill:black}.like-icon:active .core,.like-icon:active .main-body,.like-icon.is-liked .core,.like-icon.is-liked .main-body,.like-icon.is-liked .contour{fill:red}.like-icon.is-liked .heart{transform-origin:center;animation:heart .3s .1s ease-in alternate 2}.like-icon.is-liked .sparks{animation:sparks .3s .3s ease-in alternate 2}@keyframes heart{to{transform:scale(1.25)}}@keyframes sparks{to{opacity:1}}
